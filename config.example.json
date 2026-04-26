@@ -2,7 +2,8 @@
   "users": {
     "123456789": {
       "directory": "~/Projects/myproject",
-      "model": "claude-opus-4-7"
+      "model": "claude-opus-4-7",
+      "check_interval_minutes": 30
     },
     "987654321": {
       "directory": "~/Projects/other"

@@ -23,6 +23,7 @@ Create a `config.json` from the example:
 
 - `directory` — working directory for the Claude Code session (required)
 - `model` — Claude model to use (optional, defaults to Claude Code's default)
+- `check_interval_minutes` — if set, the bot periodically asks Claude if it has anything to say and forwards the response to the user (optional)
 
 To find your Telegram user ID, message [@userinfobot](https://t.me/userinfobot).
 
